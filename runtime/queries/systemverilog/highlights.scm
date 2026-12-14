@@ -75,6 +75,7 @@
   "global"
   "ref"
   "initial"
+  "final"
   "string"
   (unique_priority)
   (bins_keyword)
